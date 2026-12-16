@@ -1,1 +1,1 @@
-# ATLAS-enterprise-AI
+# ATLAS-Enterprise-AI
